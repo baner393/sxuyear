@@ -1,5 +1,8 @@
 # SXUPaper 论文排版助手（开源版）
 
+简体中文 · [English](README.en.md)
+
+
 山西财经大学学年论文 Markdown → DOCX 自动排版引擎。
 
 **体验完整功能请下载 Windows 客户端：** <https://sxupaper.b100.top/>
